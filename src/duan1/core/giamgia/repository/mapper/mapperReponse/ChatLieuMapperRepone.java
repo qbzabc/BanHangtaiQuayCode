@@ -1,0 +1,30 @@
+/*
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+ * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
+ */
+package duan1.core.giamgia.repository.mapper.mapperReponse;
+import java.sql.ResultSet;
+import java.sql.SQLException;
+import duan1.entity.ChatLieu;
+import duan1.core.giamgia.repository.base.RowMapper;
+import duan1.constant.StatusEntity;
+import duan1.entity.ChatLieu;
+import java.util.List;
+public class ChatLieuMapperRepone implements RowMapper<ChatLieu>{
+
+    @Override
+    public ChatLieu mapRow(ResultSet res) {
+            ChatLieu list = new ChatLieu();
+            try {
+                list.setId(res.getString("id"));
+                list.setMaChatLieu(res.getString("ma_chat_lieu"));
+                list.setTenChatLieu(res.getString("ten_chat_lieu"));
+            return list;
+        } catch (Exception e) {
+            e.printStackTrace();
+            return null;
+        }
+    }
+   
+    
+}

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<palette_item version="1.0">
+  <component classname="de.wannawork.jcalendar.TestFrame" />
+  <classpath>
+      <resource type="jar" name="D:\du_an_1\jcalendar-0.8.1\jcalendar-0.8.1.jar" />
+  </classpath>
+</palette_item>
